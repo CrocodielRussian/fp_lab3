@@ -1,0 +1,17 @@
+# Stack / Cabal artifacts
+.stack-work/
+dist/
+dist-newstyle/
+
+# IDE/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+
+
+# Logs / misc
+*.log

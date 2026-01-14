@@ -1,0 +1,34 @@
+name: fp-lab3
+version: 0.1.0.0
+github: yourname/fp_lab3
+license: MIT
+author: Croco
+maintainer: you@example.com
+extra-source-files: []
+
+ghc-options:
+  - -Wall
+
+dependencies:
+  - base >= 4.14 && < 5
+
+library:
+  source-dirs: [src]
+
+executables:
+  fp-lab3-exe:
+    main: Main.hs
+    source-dirs: src
+    dependencies:
+      - fp-lab3
+
+tests:
+  unit:
+    main: Spec.hs
+    source-dirs: test
+    ghc-options:
+      - -Wall
+    dependencies:
+      - base
+      - HUnit
+      - fp-lab3
